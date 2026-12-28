@@ -20,8 +20,15 @@ api.interceptors.request.use((config) => {
 api.interceptors.response.use(
   (response) => response,
   (error) => {
-    const message =
+    const status = error?.response?.status;
+    let message =
       error?.response?.data?.message || error?.message || 'Something went wrong. Please try again.';
+
+    if (status === 405 && !import.meta.env.VITE_API_URL) {
+      message =
+        'Backend API URL is not configured. Deploy coffee-shop/backend and set VITE_API_URL in Vercel Environment Variables.';
+    }
+
     return Promise.reject(new Error(message));
   }
 );

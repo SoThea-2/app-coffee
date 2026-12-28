@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Brew &amp; Bean</string>
+    <string name="title_activity_main">Brew &amp; Bean</string>
+    <string name="package_name">com.brewandbean.coffeeshop</string>
+    <string name="custom_url_scheme">com.brewandbean.coffeeshop</string>
+</resources>

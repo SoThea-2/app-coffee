@@ -1,0 +1,23 @@
+{
+  "appId": "com.brewandbean.coffeeshop",
+  "appName": "Brew & Bean",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#2B1B12"
+  },
+  "android": {
+    "backgroundColor": "#2B1B12"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "backgroundColor": "#2B1B12",
+      "showSpinner": false
+    }
+  }
+}
